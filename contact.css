@@ -1,0 +1,241 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.header {
+  min-height: 70vh;
+  width: 100%;
+  background-image: linear-gradient(rgba(4, 9, 30, 0.7), rgba(4, 9, 30, 0.7)),
+    url("images/okay.jpeg");
+  background-position: center;
+  background-size: cover;
+  position: relative;
+  color: #fff;
+}
+
+.navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2% 6%;
+  gap: 1rem;
+}
+
+.navigation img {
+  max-width: 160px;
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.nav {
+  flex: 1;
+  text-align: right;
+}
+
+.nav ul {
+  list-style: none;
+  display: inline-flex;
+  gap: 0.5rem;
+  align-items: center;
+  padding: 0;
+  margin: 0;
+}
+
+.nav ul li {
+  position: relative;
+  padding: 8px 13px;
+}
+
+.nav a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 0.4px;
+  display: inline-block;
+  padding: 2px 0;
+  font-weight: 700;
+}
+
+.nav ul li::after {
+  content: "";
+  width: 0%;
+  height: 2px;
+  background: rgb(28, 42, 74);
+  display: block;
+  margin: 6px auto 0;
+  transition: width 0.28s ease;
+}
+
+.nav ul li:hover::after {
+  width: 100%;
+}
+
+.nav ul li:hover {
+  transform: translateY(-2px);
+}
+
+.text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(92%, 960px);
+  text-align: center;
+  color: #fff;
+  padding: 2rem;
+}
+
+.text h1 {
+  font-size: clamp(1.6rem, 3.6vw, 2.6rem);
+  line-height: 1.05;
+  margin-bottom: 0.8rem;
+  font-weight: 700;
+}
+
+.contact-container {
+  display: flex;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url(images/Pacific\ Branch\ -\ Scenic\ Regional\ Library\ by\ Sapp\ Design\,\ Library\ Architect.jpeg);
+  background-position: center;
+  background-size: cover;
+  border-radius: 10px;
+  padding: 100px 0;
+  margin: 100px auto;
+  margin-top: 15%;
+  width: 80%;
+  text-align: center;
+}
+
+.contact-tab {
+  width: 50%;
+}
+
+.contact-tab a {
+  color: white;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 5px;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.contact-tab h2 {
+  font-size: 30px;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 5px;
+}
+
+address {
+  font-style: normal;
+  font-size: 15px;
+  color: white;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+  width: 90%;
+  padding: 12px;
+  margin: 8px 50px;
+  border: 2px solid white;
+  border-radius: 4px;
+  font-size: 20px;
+  margin-bottom: 10%;
+  background-color: transparent;
+  outline: none;
+  color: #fff;
+  box-sizing: border-box;
+}
+
+.contact-form button {
+  font-size: 20px;
+  padding: 12px 24px;
+  border: 2px solid white;
+  background-color: transparent;
+  color: white;
+  cursor: pointer;
+  transition: transform 1s ease-in-out;
+}
+
+.contact-form button:hover {
+  transform: scale(1.05);
+}
+
+.icons-tab {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.icons-tab a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: transparent;
+  color: white;
+  font-size: 20px;
+  transition: 0.3s ease;
+  border: 1px solid white;
+}
+
+.icons-tab a:hover {
+  background-color: rgba(0, 0, 0, 0.2);
+  transform: scale(1.05);
+}
+
+.contact-form {
+  width: 400px;
+  top: 20px;
+  border-radius: 10px;
+}
+
+.footer {
+  width: 100%;
+  text-align: center;
+  padding: 30px 0;
+  margin-top: 150px;
+}
+
+.footer h4 {
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+.icons {
+  margin-top: 30px;
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.icons a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  color: black;
+  font-size: 20px;
+  transition: 0.3s ease;
+  border: 1px solid black;
+}
+
+.icons a:hover {
+  background-color: rgba(0, 0, 0, 0.2);
+  transform: scale(1.05);
+}

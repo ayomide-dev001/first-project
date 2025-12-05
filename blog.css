@@ -1,0 +1,233 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.header {
+  min-height: 100vh;
+  width: 100%;
+  background-image: linear-gradient(rgba(4, 9, 30, 0.7), rgba(4, 9, 30, 0.7)),
+    url("images/Shepley\ Bulfinch\ Transforms\ North\ Shore\ Community\ College\ _\ High-Profile\ Monthly.jpeg");
+  background-position: center;
+  background-size: cover;
+  position: relative;
+  color: #fff;
+}
+
+/* NAVIGATION */
+.navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2% 6%;
+  gap: 1rem;
+}
+
+/* Logo */
+.navigation img {
+  max-width: 160px;
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* NAV LINKS */
+.nav {
+  flex: 1;
+  text-align: right;
+}
+
+.nav ul {
+  list-style: none;
+  display: inline-flex;
+  gap: 0.5rem;
+  align-items: center;
+  padding: 0;
+  margin: 0;
+}
+
+.nav ul li {
+  position: relative;
+  padding: 8px 13px;
+}
+
+/* link style */
+.nav a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 0.4px;
+  display: inline-block;
+  padding: 2px 0;
+  font-weight: 700;
+}
+
+/* underline animation */
+.nav ul li::after {
+  content: "";
+  width: 0%;
+  height: 2px;
+  background: rgb(28, 42, 74);
+  display: block;
+  margin: 6px auto 0;
+  transition: width 0.28s ease;
+}
+
+.nav ul li:hover::after {
+  width: 100%;
+}
+
+.nav ul li:hover {
+  transform: translateY(-2px);
+}
+
+/* HERO TEXT (centered) */
+.text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(52%, 860px);
+  text-align: center;
+  color: #fff;
+  padding: 2rem;
+}
+
+/* H1 TEXT*/
+.text h1 {
+  font-size: 80px;
+  line-height: 1.05;
+  margin-bottom: 0.8rem;
+  font-weight: 700;
+}
+
+.text P {
+  font-size: 20px;
+  line-height: 1.6;
+  margin-bottom: 1.25rem;
+  opacity: 0.95;
+  font-weight: bold;
+}
+
+.text button {
+  padding: 10px;
+  width: 20%;
+  color: #fff;
+  background-color: rgb(1, 1, 145);
+  border: 2px solid white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 1s ease-in-out;
+}
+
+button:hover {
+  background-color: transparent;
+  transform: scale(1.05);
+}
+
+.header-container {
+  position: relative;
+  width: 100%;
+  height: auto;
+  margin: auto;
+  margin-top: 20px;
+  display: flex;
+  gap: 20px;
+  padding: 10%;
+  position: relative;
+}
+
+.header-menu {
+  background: linear-gradient(rgba(4, 9, 30, 0.7), rgba(4, 9, 30, 0.7));
+  display: flex;
+  margin: auto;
+  margin-top: 80%;
+  margin-bottom: 30%;
+  flex: 1;
+  padding-top: 5%;
+  flex-direction: column;
+}
+
+.header-menu h3 {
+  color: white;
+  font-size: 20px;
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.bot {
+  padding: 10px;
+  width: 30%;
+  color: #fff;
+  background: transparent;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 1s ease-in-out;
+  margin: auto;
+  margin-bottom: 20px;
+}
+
+.bot:hover {
+  background-color: transparent;
+  transform: scale(1.05);
+}
+
+.news {
+  width: 80%;
+  margin: auto;
+  padding: 50px 0;
+  display: flex;
+}
+
+.news-tab {
+  width: 30%;
+  height: 20%;
+  margin: 0 15px;
+  padding: 20px;
+  background-color: #fff3f3;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  position: relative;
+}
+
+.news-tab img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 15px;
+}
+
+.news-tab h3 {
+  font-size: 1.5rem;
+  margin: 15px 0;
+  color: black;
+  font-weight: bold;
+}
+
+.news-tab p {
+  font-size: 2rem;
+}
+
+.button-tab {
+  padding: 10px;
+  width: 50%;
+  position: relative;
+  cursor: pointer;
+  margin-top: 20px;
+  left: 50%;
+  background-color: rgb(1, 1, 145);
+}
+
+.news-menu {
+  width: 30%;
+  height: 20%;
+  margin: 0 15px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  position: relative;
+}
